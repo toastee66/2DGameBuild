@@ -9,3 +9,4 @@ Major mod includes XP bar, defeating enemies gives you experience to fill the ba
 The major mod is likely the biggest challenge since it has both a new UI element and a change to the way the game works by increasing possible attack damage, so it required more scripting.
 ### Will you continue working on this assignment? If yes, what might be some changes you will add later?
 I believe the work is complete, but if we were to add more the first things would probably be to change the background of the scene.
+### Video playthrough link: https://www.youtube.com/watch?v=0Rix99_9qR0 
